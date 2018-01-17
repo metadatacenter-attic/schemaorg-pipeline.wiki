@@ -83,5 +83,5 @@ studyLocation:               /clinical_study/location/facility
         postalCode:          /zip
         addressCountry:      /country
 ```
-Please visit the [playground](https://schemaorg.metadatacenter.org/playground) (Try Example > Example CAML: Annotate ClinicalTrials.gov XML document) to see the full-length map and the live demo of evaluating this mapping.
+Please visit the [playground](https://schemaorg.metadatacenter.org/playground) (Try Example > Example CAML: Annotate ClinicalTrials.gov XML document) to see the full-length map and a live demo of evaluating this mapping.
 
