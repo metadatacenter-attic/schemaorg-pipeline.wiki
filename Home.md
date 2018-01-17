@@ -4,5 +4,5 @@
 
 ## Mapping Language
 
-* CAML
-* RML
+* [CAML](https://github.com/metadatacenter/schemaorg-pipeline/wiki/CAML)
+* [RML](https://github.com/metadatacenter/schemaorg-pipeline/wiki/RML)
