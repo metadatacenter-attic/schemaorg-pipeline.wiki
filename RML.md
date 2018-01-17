@@ -1,5 +1,3 @@
-# RML
-
 RML or RDF Mapping language is a generic mapping language defined to express rules that map data in heterogeneous structures to the RDF data model. Please refer to [RML.io](http://rml.io/RMLmappingLanguage.html) for detailed information about the language specification.
 
 To be used in schemaorg-pipeline, however, we need to apply two syntax rules:
