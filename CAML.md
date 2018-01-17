@@ -1,5 +1,3 @@
-# CAML
-
 CAML is a recursive acronym for "CAML is Another Mapping Language". It is a native mapping language used by the schemaorg-pipeline library to write a _data map_ between _schema.org_ terms and the source data.
 
 A data map in CAML is composed of one or more mapping definitions. A _mapping definition_ is written as a key-value pair separated by a colon and at least one space, where the key is the schema.org keyword and the value is either a data path, a data object or a constant value.
