@@ -45,6 +45,24 @@ identifier:  /Dataset/SecondaryIdentifier
 identifier:  /Dataset/Others/PMID
 ```
 
+## Extended Expressions
+
+### Pair
+
+A _pair_ is a double-constant value enclosed by round brackets. It is useful to assign two strings in a single mapping defintion. For example:
+```
+@prefix:  ('schema', 'http://schema.org/')
+@prefix:  ('rdf', 'http://www.w3.org/1999/02/22-rdf-syntax-ns#')
+@prefix:  ('rdfs', 'http://www.w3.org/2000/01/rdf-schema#')
+```
+(For now the expression is used exclusively by the `@prefix` keyword)
+
+## Reserved Keywords
+
+* **@id**: (optional) to indicate the instance unique identifier. If present, the value is used for filtering in the data extraction step.
+* **@type**: (mandatory) to indicate the instance's _schema.org_ type.
+* **@prefix**: (optional) to specify the prefix definition used by the source data.
+
 ## Data Map Example
 
 The example below shows an example of a data map used to generate _schema.org_ markup data from XML documents in [ClinicalTrials.gov](https://clinicaltrials.gov) website.
