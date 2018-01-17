@@ -23,7 +23,7 @@ Once the package is installed in your local Maven repository, open the `pom.xml`
 (Please note the version number may change in the future and we are still using the -SNAPSHOT tag)
 
 ## The pipeline model
-The code to construct a pipeline is generally in the form of:
+The code to construct a pipeline generally uses the pattern below:
 ```
 String output = Pipeline.create()
       .pipe(...Function1...)
@@ -32,7 +32,7 @@ String output = Pipeline.create()
       ...
       .run(input);
 ```
-where the `Function` is any static function with an input and output of String, the execution order is from top to bottom (i.e., from `Function1` to `FunctionN`), the length of the pipeline depends on the `pipe` count and the `input` is the source data.
+where the `Function` is any static function with an input and output of String, the execution order is from top to bottom (i.e., from `Function1` to `FunctionN`), the length of the pipeline is the number of the 'pipe' call and the source data is the input.
 
 You might need to translate the data map in a separate method and attach the result in one of the `Function`. The example below shows our implementation for the _xml-pipeline_:
 
