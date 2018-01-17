@@ -168,4 +168,4 @@ The example below shows an example of a data map using the RML notation used to 
       rr:objectMap [ rml:reference "/country" ]
    ].
 ```
-Please visit the [playground](https://schemaorg.metadatacenter.org/playground) (Try Example > Example RML: Annotate ClinicalTrials.gov XML document) to see the full-length map and the live demo of evaluating this mapping.
+Please visit the [playground](https://schemaorg.metadatacenter.org/playground) (Try Example > Example RML: Annotate ClinicalTrials.gov XML document) to see the full-length map and a live demo of evaluating this mapping.
