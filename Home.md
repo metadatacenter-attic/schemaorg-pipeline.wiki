@@ -1,6 +1,6 @@
 ## User Guide
 
-* Programming with schemaorg-pipeline
+* [Programming with schemaorg-pipeline](https://github.com/metadatacenter/schemaorg-pipeline/wiki/Programming-with-schemaorg-pipeline)
 
 ## Mapping Language
 
