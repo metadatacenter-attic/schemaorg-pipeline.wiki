@@ -61,9 +61,16 @@ A _pair_ is a double-constant value enclosed by round brackets. It is useful to 
 
 _Concat_ is a function to concatenate one value from a data source with some strings. Example usages:
 ```
-=concat(/dataset/identifier, '-ID')  // returns "12345-ID"
-=concat('ID-', /dataset/identifier)  // returns "ID-12345"
-=concat('http://identifier.org/mesh/', /dataset/identifier, '-ID')   // returns "http://identifier.org/mesh/12345-ID"
+=concat(/dataset/identifier, '-ID')
+=concat('ID-', /dataset/identifier)
+=concat('http://identifier.org/mesh/', /dataset/identifier, '-ID')
+```
+
+Assuming the `/dataset/identifier` contains a value "12345", then the function will give the outputs, as follows:
+```
+"12345-ID"
+"ID-12345"
+"http://identifier.org/mesh/12345-ID"
 ```
 
 ## Reserved Keywords
