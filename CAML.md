@@ -49,13 +49,22 @@ identifier:  /Dataset/Others/PMID
 
 ### Pair
 
-A _pair_ is a double-constant value enclosed by round brackets. It is useful to assign two strings in a single mapping defintion. For example:
+A _pair_ is a double-constant value enclosed by round brackets. It is useful to assign two strings in a single mapping definition. For example:
 ```
 @prefix:  ('schema', 'http://schema.org/')
 @prefix:  ('rdf', 'http://www.w3.org/1999/02/22-rdf-syntax-ns#')
 @prefix:  ('rdfs', 'http://www.w3.org/2000/01/rdf-schema#')
 ```
-(For now the expression is used exclusively by the `@prefix` keyword)
+(For now, the expression is used exclusively by the `@prefix` keyword)
+
+### Concat
+
+_Concat_ is a function to concatenate one value from a data source with some strings. Example usages:
+```
+=concat(/dataset/identifier, '-ID')  // returns "12345-ID"
+=concat('ID-', /dataset/identifier)  // returns "ID-12345"
+=concat('http://identifier.org/mesh/', /dataset/identifier, '-ID')   // returns "http://identifier.org/mesh/12345-ID"
+```
 
 ## Reserved Keywords
 
